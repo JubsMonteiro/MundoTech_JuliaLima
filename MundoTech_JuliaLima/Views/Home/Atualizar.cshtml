@@ -1,0 +1,32 @@
+﻿
+@{
+    ViewData["Title"] = "Atualizar";
+}
+<h1>Atualizar</h1>
+<div>
+
+    <form method="post" asp-action="Atualizar">
+        <label>Id: </label>
+        <input type="number" name="id" />
+        <label>Nome: </label>
+        <input type="text" name="nome" />
+        <label>Sobrenome: </label>
+        <input type="text" name="sobrenome" />
+        <label>Idade: </label>
+        <input type="number" name="idade" />
+        <label>Cpf: </label>
+        <input type="text" name="cpf" />
+        <label>Numero do cartão: </label>
+        <input type="text" name="numeroCartao" />
+        <label>Validade do cartão: </label>
+        <input type="text" name="validadeCartao" />
+        <label>Cvv: </label>
+        <input type="number" name="cvv" />
+        <label>Numero da casa: </label>
+        <input type="number" name="numeroCasa" />
+        <label>Bairro: </label>
+        <input type="text" name="bairro" />
+        <button action="submit">Alterar</button>
+    </form>
+</div>
+<p>@ViewData["Message"]</p>

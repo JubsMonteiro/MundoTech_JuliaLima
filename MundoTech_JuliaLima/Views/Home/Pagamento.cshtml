@@ -1,0 +1,18 @@
+﻿
+@{
+    ViewData["Title"] = "Pagamento";
+}
+
+<h1>Pagamento</h1>
+<form method="post" asp-action="Pagamento">
+    <label>Id: </label>
+    <input type="number" name="id" />
+    <button action="submit">Consultar</button>
+</form>
+</div>
+
+<p>Cpf: @ViewData["CpfEncontrado"]</p>
+<p>NumeroCartao: @ViewData["NumeroCartaoEncontrado"]</p>
+<p>Validade: @ViewData["ValidadeCartaoEncontrado"]</p>
+<p>Cvv: @ViewData["CvvEncontrado"]</p>
+
